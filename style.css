@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+body {
+	background-color: cadetblue;
+}
+img {
+	width: 300px;
+}
+img.hover {
+	border: dotted 5px pink;
+	width: 400x;
+	border-radius: 70%;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 15px 30px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: hotpink;
+}
